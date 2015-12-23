@@ -6,7 +6,7 @@ Issues about something not working as intended. Original post should include the
 * platform (operating system, architecture)
 * version of package in question
 * steps suitable to reproduce the problem
-* error message / console output
+* error message/console output
 * if you are willing to share: log files
 
 ## enhancement
@@ -14,7 +14,7 @@ Issues that introduce new functionality. Original post should include the follow
 * description of desired functionality
 * a (prosaic) description of a use case
 
-Optionally add suggestions/ideas about how to implement the feature. As always, PRs are always welcome. :)
+Optionally add suggestions/ideas about how to implement the feature. As always, [[PRs | ../CONTRIBUTING.rst]] are always welcome. :)
 
 ## duplicate
 Indicates that the issues topic has been addressed in another one before and all discussion/comments should happen in the referenced thread instead.
@@ -29,7 +29,7 @@ Indicates that the subject of the issue has been evaluated and considered, but w
 These labels purpose is to encourage potential contributers to find something to work on and to lower the entry barrier by pointing out skills needed to address the issue.
 
 ## easy
-Indicates low-hanging fruits. These tickets generally should fit the following requirements:
+Indicates [low-hanging fruits](http://www.urbandictionary.com/define.php?term=low-hanging%20fruit). These tickets generally should fit the following requirements:
 * no comprehensive knowledge of the entire code base needed
 * no particular 3rd party library familiarity required
 * most likely does not involve long term effort
