@@ -18,6 +18,7 @@ It is also worth noting that hamster-cli's regex pattern is much nicer (using na
  * collects up to including the start of the next target tay. that is if `day-start` is at 6:00 it will look up to 5:59:59 of the following day.
 * [orders by start time](https://github.com/projecthamster/hamster/blob/master/src/hamster/storage/db.py#L690)
 * original implementation jumps through [some loops]# (https://github.com/projecthamster/hamster/blob/master/src/hamster/storage/db.py#L705) in order to deal with empty end time. we don't have to.
+* Fetches all facts that **end** after/at our timeframe-start (or `end` is Null) AND where **start** is at/before our timeframe-end. That means in particular that we include facts that may start or end before our timeframe as long as they intersect with out timeframe.
 
 # Fact().date
 The concep of a `date` is actually rather complex in the [original](https://github.com/projecthamster/hamster/blob/master/src/hamster/storage/db.py#L715) implementation.
