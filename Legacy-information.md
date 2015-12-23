@@ -21,6 +21,10 @@ It is also worth noting that hamster-cli's regex pattern is much nicer (using na
 * We fetch all fact which are fully in our reference frame. 
 * Originaly we assumed: Fetches all facts that **end** after/at our timeframe-start (or `end` is Null) AND where **start** is at/before our timeframe-end. That means in particular that we include facts that may start or end before our timeframe as long as they intersect with out timeframe.
  *`WHERE (a.end_time >= ? OR a.end_time IS NULL) AND a.start_time <= ? (START; END)`
+* About **search terms**:
+ * [can be prefixed](https://github.com/projecthamster/hamster/blob/master/src/hamster/storage/db.py#L679) with `not` to reverse search!
+ * matching is done against the `index`
+
 
 # Fact().date
 The concep of a `date` is actually rather complex in the [original](https://github.com/projecthamster/hamster/blob/master/src/hamster/storage/db.py#L715) implementation.
