@@ -10,3 +10,15 @@ It appears that the legacy backend raw_fact parsing originaly found in `hamster.
 so ever. 
 A more comprehensive parser can be found in recent versions of `legacyy hamster-cli`.
 It is also worth noting that hamster-cli's regex pattern is much nicer (using named groups) and seems less hackish.
+
+# get_facts()
+
+* actual lookup [function](https://github.com/projecthamster/hamster/blob/master/src/hamster/storage/db.py#L645)
+ * handles normalization to `day-start`
+ * collects up to including the start of the next target tay. that is if `day-start` is at 6:00 it will look up to 5:59:59 of the following day.
+* [orders by start time](https://github.com/projecthamster/hamster/blob/master/src/hamster/storage/db.py#L690)
+* original implementation jumps through [some loops]# (https://github.com/projecthamster/hamster/blob/master/src/hamster/storage/db.py#L705) in order to deal with empty end time. we don't have to.
+
+# Fact().date
+The concep of a `date` is actually rather complex in the [original](https://github.com/projecthamster/hamster/blob/master/src/hamster/storage/db.py#L715) implementation.
+Most noteable there is logic there to determine multi-date Facts `Facts.date` based on which date() has the majority of its time.
