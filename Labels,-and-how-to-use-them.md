@@ -15,7 +15,7 @@ Issues that introduce new functionality. Original post should include the follow
 * a (prosaic) description of a use case
 
 Optionally add suggestions/ideas about how to implement the feature. As always, [
-PRs](..blob/develop/CONTRIBUTING.rst) are always welcome. :)
+PRs](https://github.com/elbenfreund/hamsterlib/blob/develop/CONTRIBUTING.rst) are always welcome. :)
 
 ## duplicate
 Indicates that the issues topic has been addressed in another one before and all discussion/comments should happen in the referenced thread instead.
