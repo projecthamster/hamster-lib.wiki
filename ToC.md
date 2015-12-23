@@ -1,0 +1,1 @@
+* [bug](https://github.com/elbenfreund/hamsterlib/wiki/Labels,-and-how-to-use-them#bug)
