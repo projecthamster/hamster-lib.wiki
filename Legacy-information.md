@@ -29,3 +29,10 @@ It is also worth noting that hamster-cli's regex pattern is much nicer (using na
 # Fact().date
 The concep of a `date` is actually rather complex in the [original](https://github.com/projecthamster/hamster/blob/master/src/hamster/storage/db.py#L715) implementation.
 Most noteable there is logic there to determine multi-date Facts `Facts.date` based on which date() has the majority of its time.
+
+# Activities.get_all()
+* allows to pass a `search` argument that matches against (search)name
+* originaly activity names returned are converted to lowercase
+* original purpose was about *autocomplete*
+* if I understand [this](https://github.com/projecthamster/hamster/blob/master/src/hamster/storage/db.py#L775) right, we only return activities associated to `deleted`Fact instances?!
+* returns ordered by associated `Fact.start_date` (descending) and secondarily by `activity.name`
