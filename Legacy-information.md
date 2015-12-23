@@ -34,5 +34,5 @@ Most noteable there is logic there to determine multi-date Facts `Facts.date` ba
 * allows to pass a `search` argument that matches against (search)name
 * originaly activity names returned are converted to lowercase
 * original purpose was about *autocomplete*
-* if I understand [this](https://github.com/projecthamster/hamster/blob/master/src/hamster/storage/db.py#L775) right, we only return activities associated to `deleted`Fact instances?!
+* if I understand [this](https://github.com/projecthamster/hamster/blob/master/src/hamster/storage/db.py#L775) right, we only return activities associated to `Fact` instances that are `deleted=False`
 * returns ordered by associated `Fact.start_date` (descending) and secondarily by `activity.name`
